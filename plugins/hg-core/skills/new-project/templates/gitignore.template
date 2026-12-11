@@ -1,0 +1,25 @@
+# Dependencies (no trailing slash: a trailing slash does not ignore a symlinked folder)
+node_modules
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.keystore
+*.jks
+
+# Local agent and tool state
+.claude/settings.local.json
+.playwright-mcp/
+_bmad/custom/config.user.toml
+
+# Screenshots and scratch output
+_captures/
+*.log
+
+# OS
+.DS_Store

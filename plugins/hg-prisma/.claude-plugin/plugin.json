@@ -1,0 +1,8 @@
+{
+  "name": "hg-prisma",
+  "description": "Prisma + Postgres: migrations only, drift, generated columns, money columns; guards against db push and pending local migrations.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

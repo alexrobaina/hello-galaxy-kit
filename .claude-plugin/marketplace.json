@@ -1,0 +1,54 @@
+{
+  "name": "hello-galaxy-kit",
+  "owner": {
+    "name": "Hello Galaxy"
+  },
+  "description": "Private kit of agents, skills, hooks and rules distilled from real products. Start any new project with everything already learned.",
+  "plugins": [
+    {
+      "name": "hg-core",
+      "source": "./plugins/hg-core",
+      "description": "Always-on engineering principles, safety hooks (test guard, verify on stop, no sweep commits, process guard), and the kit's own skills: new project, promote a lesson, weekly retro."
+    },
+    {
+      "name": "hg-design",
+      "source": "./plugins/hg-design",
+      "description": "Studio-grade design process (references, tokens, screenshots, fix) plus graphic designer and illustrator agents."
+    },
+    {
+      "name": "hg-finance",
+      "source": "./plugins/hg-finance",
+      "description": "Money and accounting rules for products that handle cash, sales tax, debts and commissions, plus a read-only accountant reviewer agent."
+    },
+    {
+      "name": "hg-latam",
+      "source": "./plugins/hg-latam",
+      "description": "Building for Latin American users: mid-range Android UX, neutral Spanish copy, WhatsApp, money input, per-country fiscal and legal."
+    },
+    {
+      "name": "hg-growth",
+      "source": "./plugins/hg-growth",
+      "description": "Sales, SEO and Instagram for small businesses: sales agent, SEO auditor agent, Instagram skills (Spanish-aware fork), third-party packs to install."
+    },
+    {
+      "name": "hg-nextjs",
+      "source": "./plugins/hg-nextjs",
+      "description": "Next.js App Router gotchas: dev server, fonts, images, auth, edge runtime, PDFs, technical SEO, browser floor."
+    },
+    {
+      "name": "hg-prisma",
+      "source": "./plugins/hg-prisma",
+      "description": "Prisma + Postgres: migrations only, drift, generated columns, money columns; guards against db push and pending local migrations."
+    },
+    {
+      "name": "hg-react-native",
+      "source": "./plugins/hg-react-native",
+      "description": "React Native apps: platform traps, own dialogs, battery, deep links, app store and Play release, iOS push."
+    },
+    {
+      "name": "hg-aws",
+      "source": "./plugins/hg-aws",
+      "description": "Docker + AWS deploys that tell the truth: health gate, rollback, migrator image, zero-downtime nginx, diagnosing from access logs, email deliverability."
+    }
+  ]
+}

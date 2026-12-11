@@ -1,0 +1,8 @@
+{
+  "name": "hg-react-native",
+  "description": "React Native apps: platform traps, own dialogs, battery, deep links, app store and Play release, iOS push.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

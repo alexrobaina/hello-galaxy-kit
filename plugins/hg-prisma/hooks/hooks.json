@@ -1,0 +1,21 @@
+{
+  "description": "hg-prisma: deny `prisma db push`, ask before `prisma migrate reset`, and warn at session start when a local dev database is missing migrations.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/migrate-status.mjs\"", "timeout": 60 }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/prisma-guard.mjs\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

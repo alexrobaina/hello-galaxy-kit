@@ -1,0 +1,8 @@
+{
+  "name": "hg-nextjs",
+  "description": "Next.js App Router gotchas: dev server, fonts, images, auth, edge runtime, PDFs, technical SEO, browser floor.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

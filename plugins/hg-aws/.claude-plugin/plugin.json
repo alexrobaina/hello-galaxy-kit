@@ -1,0 +1,8 @@
+{
+  "name": "hg-aws",
+  "description": "Docker + AWS deploys that tell the truth: health gate, rollback, migrator image, zero-downtime nginx, diagnosing from access logs, email deliverability.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

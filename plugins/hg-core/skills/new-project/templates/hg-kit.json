@@ -1,0 +1,8 @@
+{
+  "tests": {
+    "skipScripts": ["test:db"]
+  },
+  "verify": {
+    "enabled": true
+  }
+}

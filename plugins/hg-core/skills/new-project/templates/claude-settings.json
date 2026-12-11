@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "hello-galaxy-kit": {
+      "source": {
+        "source": "github",
+        "repo": "<owner>/hello-galaxy-kit"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "hg-core@hello-galaxy-kit": true
+  }
+}

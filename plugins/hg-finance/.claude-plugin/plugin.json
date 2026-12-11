@@ -1,0 +1,8 @@
+{
+  "name": "hg-finance",
+  "description": "Money and accounting rules for products that handle cash, sales tax, debts and commissions, plus a read-only accountant reviewer agent.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "hg-latam",
+  "description": "Building for Latin American users: mid-range Android UX, neutral Spanish copy, WhatsApp, money input, per-country fiscal and legal.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}

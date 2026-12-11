@@ -1,0 +1,8 @@
+{
+  "name": "hg-core",
+  "description": "Always-on engineering principles, safety hooks (test guard, verify on stop, no sweep commits, process guard), and the kit's own skills: new project, promote a lesson, weekly retro.",
+  "author": {
+    "name": "Hello Galaxy"
+  },
+  "license": "UNLICENSED"
+}
